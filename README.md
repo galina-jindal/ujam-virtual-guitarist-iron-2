@@ -74,3 +74,4 @@ Version 2026.1 renamed several cabinet entries to match the new IR set. Projects
 Ujam Virtual Guitarist Iron 2 is a product of UJAM Music Technology GmbH. Windows, VST, and AAX are trademarks of their respective owners. Feature availability and behavior may differ between host applications and plugin formats.
 
 <!-- m:39202d205b -->
+
